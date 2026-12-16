@@ -220,11 +220,13 @@ Technology solutions for resource monitoring, energy performance analysis, susta
 
 </div>
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rafiul585&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafiul585&theme=github_dark" alt="GitHub Profile Summary"/>
 
 </div>
+
 
 ---
 
